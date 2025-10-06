@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: 248 250 252; /* slate-50 */
+  --bg-secondary: 255 255 255; /* white */
+  --text-primary: 15 23 42; /* slate-900 */
+  --text-secondary: 71 85 105; /* slate-600 */
+  --border-primary: 226 232 240; /* slate-200 */
+  --primary: 79 70 229; /* indigo-600 */
+  --primary-hover: 67 56 202; /* indigo-700 */
+}
+
+html.dark {
+  --bg-primary: 15 23 42; /* slate-900 */
+  --bg-secondary: 30 41 59; /* slate-800 */
+  --text-primary: 248 250 252; /* slate-50 */
+  --text-secondary: 148 163 184; /* slate-400 */
+  --border-primary: 51 65 85; /* slate-700 */
+  --primary: 99 102 241; /* indigo-500 */
+  --primary-hover: 129 140 248; /* indigo-400 */
+}
+
+body {
+  @apply bg-bg-primary text-text-primary;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
